@@ -8,6 +8,23 @@ Repos que fueron retirados de la lista porque fueron archivados, deprecados o ya
 
 ## Deprecados
 
+## Retirados en la revisión
+
+- [AUVASA Python](https://github.com/JaviBarnat/auvasa-python) - Sin commits en la rama principal desde 2018-02. Sustituido por [API AUVASA](https://github.com/VallaBus/api-auvasa) y [AuvasaKit](https://github.com/pespinel/AuvasaKit).
+- [Awesome UVa](https://github.com/garciparedes/awesome-uva) - Sin commits en la rama principal desde 2021-07.
+- [Datos Abiertos CyL Bot](https://github.com/ComputingVictor/datos-abiertos-cyl-bot) - Sin commits en la rama principal desde 2025-09.
+- [Metrominuto Web](https://github.com/gpm0009/TFG_MetrominutoWeb) - Sin commits en la rama principal desde 2020-06.
+- [NaturCyL](https://github.com/davidpob99/NaturCyL) - Sin commits en la rama principal desde 2019-04.
+- [Ofertas Empleo CyL Map](https://github.com/MarcosRecio/Castilla-y-Le-n-Ofertas-Empleo-Map) - Sin commits en la rama principal desde 2020-04.
+- [Plantilla TFG EII UVa](https://github.com/diefida/plantilla_tfg_eii_uva_latex) - Sin commits en la rama principal desde 2016-03.
+- [Radar 60 GHz](https://github.com/mecyc/TFG_RADAR_60GHZ) - Sin commits en la rama principal desde 2023-01.
+- [RPGGame USAL](https://github.com/dmjimenezbravo/RPGGameUSAL) - Sin commits en la rama principal desde 2022-06.
+- [SalTour](https://github.com/MiguelCabezasPuerto/SalTour) - Sin commits en la rama principal desde 2022-08.
+- [STEMFIE Proyectos](https://github.com/Makers-Valladolid/Stemfie-proyectos) - Sin commits en la rama principal desde 2024-08.
+- [TurisCyL](https://github.com/davidpob99/TurisCyL) - Sin commits en la rama principal desde 2020-12.
+- [UBUMLaaS](https://github.com/JoseBarbero/UBUMLaaS) - Sin commits en la rama principal desde 2021-09.
+- [Van Dyck Tormes API](https://github.com/n0nuser/vandyck-tormes-api) - Sin commits en la rama principal desde 2022-09.
+
 ## No cumplen criterios
 
 - [802.11p V2X](https://github.com/jfpastrana/802.11p) - Implementación genérica del estándar 802.11p, no específica de CyL.
